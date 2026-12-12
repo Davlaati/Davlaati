@@ -1,7 +1,8 @@
-<img width="100%" src="./profile.svg" alt="Davlati Yusupov, founder of DateCorp in Tashkent. I design and build apps in Uzbekistan, including Borib Kel for intercity rides and Daraja for exam preparation. My tools include Figma, JavaScript, Node.js, After Effects and Premiere Pro.">
+<img src="./profile.svg" width="100%" alt="Davlati Yusupov — DateCorp founder, product designer and developer in Tashkent. I build web apps and Telegram Mini Apps.">
 
 <p align="center">
-  <a href="https://t.me/budavlati"><strong>Telegram ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://t.me/borib_kel"><strong>Borib Kel ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://t.me/godaraja_bot"><strong>Daraja ↗</strong></a>
+<a href="https://t.me/borib_kel"><img src="./borib-kel.svg" width="49%" alt="Borib Kel — find a ride between cities"></a>
+<a href="https://t.me/godaraja_bot"><img src="./daraja.svg" width="49%" alt="Daraja — practice for national exams"></a>
 </p>
+
+<a href="https://t.me/budavlati"><img src="./contact.svg" width="100%" alt="Contact Davlati on Telegram. Toolkit — Figma, JavaScript, Node.js, After Effects."></a>
