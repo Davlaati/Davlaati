@@ -1,4 +1,4 @@
-<img src="./profile.svg" width="100%" alt="Davlati Yusupov — DateCorp founder, product designer and developer in Tashkent. I build web apps and Telegram Mini Apps.">
+<img src="./profile.svg?v=2" width="100%" alt="Davlati Yusupov — DateCorp founder, product designer and developer in Tashkent. I build web apps and Telegram Mini Apps.">
 
 <p align="center">
 <a href="https://t.me/borib_kel"><img src="./borib-kel.svg" width="49%" alt="Borib Kel — find a ride between cities"></a>
